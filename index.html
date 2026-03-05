@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ملحدو العرب | Arab Atheists</title>
+  <meta name="description" content="الموقع الرسمي لقناة ملحدو العرب على تليجرام | Official website for Arab Atheists Telegram channel" />
+  <style>
+    :root{
+      --bg:#0b1220; --card:#111a2e; --text:#e8eefc; --muted:#a9b4d0;
+      --accent:#7c5cff; --accent2:#23c8a7; --border:rgba(255,255,255,.10);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial;
+      background:
+        radial-gradient(1200px 700px at 85% -10%, rgba(124,92,255,.35), transparent 60%),
+        radial-gradient(900px 600px at 10% 10%, rgba(35,200,167,.22), transparent 55%),
+        var(--bg);
+      color:var(--text); line-height:1.7;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1100px; margin:0 auto; padding:24px}
+    header{
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+      position:sticky; top:0; z-index:10;
+      padding:14px 24px; border-bottom:1px solid var(--border);
+      background: rgba(11,18,32,.60); backdrop-filter: blur(10px);
+    }
+    .brand{display:flex; align-items:center; gap:12px}
+    .logo{
+      width:40px; height:40px; border-radius:14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 12px 40px rgba(124,92,255,.25);
+    }
+    nav{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+    nav a, .lang{
+      padding:8px 12px; border-radius:999px;
+      border:1px solid transparent; color:var(--muted);
+      background: rgba(255,255,255,.03);
+      cursor:pointer;
+    }
+    nav a:hover, .lang:hover{border-color:var(--border); color:var(--text)}
+    .grid{display:grid; gap:16px; grid-template-columns: 1.15fr .85fr; align-items:stretch;}
+    @media(max-width: 900px){
+      .grid{grid-template-columns:1fr}
+      header{position:relative}
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      border:1px solid var(--border);
+      border-radius:22px;
+      padding:20px;
+      box-shadow: 0 18px 60px rgba(0,0,0,.35);
+    }
+    h1{margin:0 0 10px; font-size:clamp(26px, 3.6vw, 44px)}
+    h2{margin:0 0 10px; font-size:20px}
+    p{margin:0 0 12px; color:var(--muted)}
+    .cta{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+    .btn{
+      padding:10px 14px; border-radius:14px; border:1px solid var(--border);
+      background: rgba(0,0,0,.18); color:var(--text);
+      display:inline-flex; align-items:center; gap:10px;
+    }
+    .btn.primary{
+      border:none;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 16px 40px rgba(124,92,255,.25);
+    }
+    .row{display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; margin-top:14px}
+    @media(max-width: 900px){ .row{grid-template-columns:1fr} }
+    .pill{display:inline-flex; gap:8px; align-items:center; padding:8px 12px; border-radius:999px;
+      border:1px solid var(--border); background: rgba(255,255,255,.03); color:var(--muted)}
+    .dot{width:8px; height:8px; border-radius:50%; background: var(--accent2)}
+    footer{opacity:.85; color:var(--muted); padding:26px 0}
+    .small{font-size:13px; color:var(--muted)}
+    .posts{display:grid; grid-template-columns: repeat(3, 1fr); gap:12px}
+    @media(max-width: 900px){ .posts{grid-template-columns:1fr} }
+    .embedWrap{border:1px solid var(--border); border-radius:18px; padding:10px; background: rgba(0,0,0,.16)}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <div style="font-weight:800" data-i18n="siteName">ملحدو العرب</div>
+        <div class="small" data-i18n="tagline">الموقع الرسمي لقناة تليجرام</div>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#about" data-i18n="navAbout">عن القناة</a>
+      <a href="#latest" data-i18n="navLatest">آخر المنشورات</a>
+      <a href="#contact" data-i18n="navContact">تواصل</a>
+      <button class="lang" id="langBtn" type="button" aria-label="Language">EN</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="grid" style="padding:26px 0 8px">
+      <div class="card">
+        <span class="pill"><span class="dot"></span> <span data-i18n="pill">قناة تيليجرام</span> · @Atheist_2</span>
+        <h1 data-i18n="heroTitle">ملحدو العرب — محتوى ونقاشات ومشاركات</h1>
+        <p data-i18n="heroDesc">
+          مرحبًا بك في الموقع الرسمي للقناة. يمكنك الانضمام للقناة مباشرة، أو التواصل عبر البوت المخصص.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="https://t.me/Atheist_2" target="_blank" rel="noopener" data-i18n="joinBtn">انضم للقناة</a>
+          <a class="btn" href="https://t.me/Atheists11_bot" target="_blank" rel="noopener" data-i18n="contactBotBtn">تواصل عبر البوت</a>
+          <a class="btn" href="#latest" data-i18n="seePostsBtn">شاهد المنشورات</a>
+        </div>
+
+        <div class="row">
+          <div class="embedWrap">
+            <b data-i18n="quick1Title">رابط القناة</b>
+            <div class="small">t.me/Atheist_2</div>
+          </div>
+          <div class="embedWrap">
+            <b data-i18n="quick2Title">للتواصل</b>
+            <div class="small">@Atheists11_bot</div>
+          </div>
+          <div class="embedWrap">
+            <b data-i18n="quick3Title">لغتان</b>
+            <div class="small" data-i18n="quick3Desc">عربي / English</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="about">
+        <h2 data-i18n="aboutTitle">عن القناة</h2>
+        <p data-i18n="aboutDesc">
+          اكتب هنا نبذة قصيرة عن هدف القناة ونوعية المحتوى. (سأصوغها لك بشكل احترافي إذا أرسلت لي سطرين عن رسالتكم.)
+        </p>
+        <hr style="border:none; border-top:1px solid var(--border); margin:14px 0" />
+        <div class="small" data-i18n="aboutNote">
+          ملاحظة: هذا الموقع يمكن نشره مجانًا على GitHub Pages / Netlify / Vercel.
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="latest" style="margin-top:16px">
+      <h2 data-i18n="latestTitle">آخر المنشورات</h2>
+      <p data-i18n="latestDesc">
+        هنا نعرض منشورات من القناة عبر ويدجت تيليجرام. غيّر أرقام المنشورات في الكود لتختار أحدث 3 منشورات تريدها.
+      </p>
+
+      <div class="posts" id="postGrid"></div>
+      <div class="small" style="margin-top:10px" data-i18n="latestHint">
+        تلميح: افتح t.me/s/Atheist_2 واختر أرقام المنشورات من الرابط (مثل /123).
+      </div>
+    </section>
+
+    <section class="grid" id="contact" style="grid-template-columns: .9fr 1.1fr; margin-top:16px">
+      <div class="card">
+        <h2 data-i18n="contactTitle">التواصل</h2>
+        <p data-i18n="contactDesc">
+          للتواصل السريع استخدم البوت. ويمكن إضافة بريد إلكتروني أو نموذج مراسلة إذا رغبت.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="https://t.me/Atheists11_bot" target="_blank" rel="noopener" data-i18n="contactBotBtn2">تواصل عبر البوت</a>
+          <a class="btn" href="https://t.me/Atheist_2" target="_blank" rel="noopener" data-i18n="joinBtn2">انضم للقناة</a>
+        </div>
+
+        <div class="small" style="margin-top:12px" data-i18n="contactOptions">
+          إذا تريد “نموذج يرسل فعليًا”، نربطه بخدمة مثل Formspree/Netlify Forms أو نرسله لبريد مخصص.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 data-i18n="extraTitle">روابط إضافية (اختياري)</h2>
+        <p class="small" data-i18n="extraDesc">
+          ضع هنا روابطك الأخرى (X / Instagram / Email). إن لم ترد، احذف هذا القسم بالكامل.
+        </p>
+        <div class="row" style="grid-template-columns:1fr 1fr; margin-top:10px">
+          <div class="embedWrap">
+            <b>Email</b>
+            <div class="small">your@email.com</div>
+          </div>
+          <div class="embedWrap">
+            <b>X / Instagram</b>
+            <div class="small">@yourhandle</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="container">
+      <div class="small">© <span id="y"></span> <span data-i18n="footer">ملحدو العرب — جميع الحقوق محفوظة</span></div>
+    </footer>
+  </main>
+
+  <script>
+    // ====== Telegram posts embed (choose any 3 post IDs you want) ======
+    const CHANNEL = "Atheist_2";
+    const POST_IDS = [1, 2, 3]; // <-- غيّرها لأحدث 3 منشورات تريد عرضها
+
+    const postGrid = document.getElementById("postGrid");
+    POST_IDS.forEach((id) => {
+      const wrap = document.createElement("div");
+      wrap.className = "embedWrap";
+      // Telegram widget script
+      wrap.innerHTML = `
+        <script async src="https://telegram.org/js/telegram-widget.js?22"
+          data-telegram-post="${CHANNEL}/${id}"
+          data-width="100%"
+          data-userpic="true"></script>
+      `;
+      postGrid.appendChild(wrap);
+    });
+
+    // ====== Simple i18n toggle ======
+    const i18n = {
+      ar: {
+        siteName:"ملحدو العرب",
+        tagline:"الموقع الرسمي لقناة تليجرام",
+        navAbout:"عن القناة",
+        navLatest:"آخر المنشورات",
+        navContact:"تواصل",
+        pill:"قناة تيليجرام",
+        heroTitle:"ملحدو العرب — محتوى ونقاشات ومشاركات",
+        heroDesc:"مرحبًا بك في الموقع الرسمي للقناة. يمكنك الانضمام للقناة مباشرة، أو التواصل عبر البوت المخصص.",
+        joinBtn:"انضم للقناة",
+        contactBotBtn:"تواصل عبر البوت",
+        seePostsBtn:"شاهد المنشورات",
+        quick1Title:"رابط القناة",
+        quick2Title:"للتواصل",
+        quick3Title:"لغتان",
+        quick3Desc:"عربي / English",
+        aboutTitle:"عن القناة",
+        aboutDesc:"اكتب هنا نبذة قصيرة عن هدف القناة ونوعية المحتوى. (سأصوغها لك بشكل احترافي إذا أرسلت لي سطرين عن رسالتكم.)",
+        aboutNote:"ملاحظة: هذا الموقع يمكن نشره مجانًا على GitHub Pages / Netlify / Vercel.",
+        latestTitle:"آخر المنشورات",
+        latestDesc:"هنا نعرض منشورات من القناة عبر ويدجت تيليجرام. غيّر أرقام المنشورات في الكود لتختار أحدث 3 منشورات تريدها.",
+        latestHint:"تلميح: افتح t.me/s/Atheist_2 واختر أرقام المنشورات من الرابط (مثل /123).",
+        contactTitle:"التواصل",
+        contactDesc:"للتواصل السريع استخدم البوت. ويمكن إضافة بريد إلكتروني أو نموذج مراسلة إذا رغبت.",
+        contactBotBtn2:"تواصل عبر البوت",
+        joinBtn2:"انضم للقناة",
+        contactOptions:"إذا تريد “نموذج يرسل فعليًا”، نربطه بخدمة مثل Formspree/Netlify Forms أو نرسله لبريد مخصص.",
+        extraTitle:"روابط إضافية (اختياري)",
+        extraDesc:"ضع هنا روابطك الأخرى (X / Instagram / Email). إن لم ترد، احذف هذا القسم بالكامل.",
+        footer:"ملحدو العرب — جميع الحقوق محفوظة"
+      },
+      en: {
+        siteName:"Arab Atheists",
+        tagline:"Official Telegram channel website",
+        navAbout:"About",
+        navLatest:"Latest posts",
+        navContact:"Contact",
+        pill:"Telegram Channel",
+        heroTitle:"Arab Atheists — updates, posts, and discussions",
+        heroDesc:"Welcome to the official website. Join the channel or contact us via the dedicated bot.",
+        joinBtn:"Join the channel",
+        contactBotBtn:"Contact via bot",
+        seePostsBtn:"See posts",
+        quick1Title:"Channel link",
+        quick2Title:"Contact",
+        quick3Title:"Bilingual",
+        quick3Desc:"Arabic / English",
+        aboutTitle:"About the channel",
+        aboutDesc:"Write a short mission statement here. (Send me 1–2 lines and I’ll polish it professionally.)",
+        aboutNote:"Note: You can publish this site for free via GitHub Pages / Netlify / Vercel.",
+        latestTitle:"Latest posts",
+        latestDesc:"We embed selected posts using Telegram widgets. Update the 3 post IDs in the code to feature your latest posts.",
+        latestHint:"Tip: Open t.me/s/Atheist_2 and copy post numbers from the URL (e.g., /123).",
+        contactTitle:"Contact",
+        contactDesc:"For fast contact, use the bot. You can also add email or a working contact form if you want.",
+        contactBotBtn2:"Contact via bot",
+        joinBtn2:"Join the channel",
+        contactOptions:"If you want a real contact form, we can connect Formspree/Netlify Forms or route messages to a dedicated email.",
+        extraTitle:"Extra links (optional)",
+        extraDesc:"Add your other links (X / Instagram / Email). If you don’t want them, remove this section.",
+        footer:"Arab Atheists — All rights reserved"
+      }
+    };
+
+    let lang = "ar";
+    const langBtn = document.getElementById("langBtn");
+
+    function applyLang(next){
+      lang = next;
+      const isAr = lang === "ar";
+      document.documentElement.lang = isAr ? "ar" : "en";
+      document.documentElement.dir  = isAr ? "rtl" : "ltr";
+      langBtn.textContent = isAr ? "EN" : "AR";
+
+      document.querySelectorAll("[data-i18n]").forEach(el=>{
+        const key = el.getAttribute("data-i18n");
+        el.textContent = i18n[lang][key] ?? el.textContent;
+      });
+    }
+
+    langBtn.addEventListener("click", ()=> applyLang(lang === "ar" ? "en" : "ar"));
+    applyLang("ar");
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
